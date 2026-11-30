@@ -381,19 +381,31 @@ button {
 }
 
 .pub-links {
-  margin: 0;
-  font-size: 13.5px;
-}
-
-.pub-links > * + *::before {
-  content: "·";
-  margin: 0 8px;
-  color: var(--line);
-  display: inline-block;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 0;
+  font-size: 12.5px;
 }
 
 .pub-links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
   font-weight: 500;
+  line-height: 1.6;
+  transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
+}
+
+.pub-links a:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  text-decoration: none;
 }
 
 .link-pending {
